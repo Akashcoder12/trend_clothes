@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TrendWear - Clothing Store</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-gray-100 text-gray-900">
+
+<!-- Header -->
+<header class="bg-white px-6 py-4 shadow-md sticky top-0 z-50 flex justify-between items-center">
+  <h1 class="text-2xl font-bold tracking-wide">TREND<span class="text-blue-500">WEAR</span></h1>
+
+  <nav class="hidden md:flex gap-6 text-sm font-medium">
+    <a href="#home" class="hover:text-blue-500">Home</a>
+    <a href="#products" class="hover:text-blue-500">Products</a>
+    <a href="#offers" class="hover:text-blue-500">Offers</a>
+    <a href="#about" class="hover:text-blue-500">About</a>
+    <a href="#contact" class="hover:text-blue-500">Contact</a>
+  </nav>
+
+  <button id="cartBtn" class="bg-blue-500 text-white px-4 py-2 rounded-full hover:bg-blue-600">
+    Cart (0)
+  </button>
+</header>
+
+<!-- Hero Section -->
+<section id="home" class="bg-black text-white px-6 py-20 text-center bg-cover bg-center" style="background-image:url('https://images.pexels.com/photos/298864/pexels-photo-298864.jpeg?auto=compress&cs=tinysrgb&w=1200');">
+  <div class="bg-black/50 p-8 rounded-xl inline-block">
+    <h2 class="text-4xl font-bold">New Winter Collection</h2>
+    <p class="mt-3 text-gray-200">Trendy • Affordable • Premium Quality</p>
+    <a href="#products" class="mt-6 inline-block bg-blue-500 px-6 py-3 rounded-full hover:bg-blue-600">Shop Now</a>
+  </div>
+</section>
+
+<!-- Products -->
+<section id="products" class="px-6 py-16 max-w-6xl mx-auto">
+  <h3 class="text-3xl font-semibold mb-6">Featured Products</h3>
+
+  <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+
+    <!-- Product Card Template -->
+    <div class="bg-white p-4 rounded-xl shadow-md">
+      <img src="https://images.pexels.com/photos/179909/pexels-photo-179909.jpeg?auto=compress&cs=tinysrgb&w=800" class="rounded-lg h-56 w-full object-cover" />
+      <h4 class="font-semibold mt-3">Men’s Denim Jacket</h4>
+      <p class="text-blue-500 font-bold">₹1499</p>
+      <button data-name="Men’s Denim Jacket" data-price="1499" class="addToCart mt-3 bg-blue-500 text-white w-full py-2 rounded-lg hover:bg-blue-600">Add to Cart</button>
+    </div>
+
+    <div class="bg-white p-4 rounded-xl shadow-md">
+      <img src="https://images.pexels.com/photos/7940635/pexels-photo-7940635.jpeg?auto=compress&cs=tinysrgb&w=800" class="rounded-lg h-56 w-full object-cover" />
+      <h4 class="font-semibold mt-3">Women Floral Dress</h4>
+      <p class="text-blue-500 font-bold">₹999</p>
+      <button data-name="Women Floral Dress" data-price="999" class="addToCart mt-3 bg-blue-500 text-white w-full py-2 rounded-lg hover:bg-blue-600">Add to Cart</button>
+    </div>
+
+    <div class="bg-white p-4 rounded-xl shadow-md">
+      <img src="https://images.pexels.com/photos/7679657/pexels-photo-7679657.jpeg?auto=compress&cs=tinysrgb&w=800" class="rounded-lg h-56 w-full object-cover" />
+      <h4 class="font-semibold mt-3">Hoodie Oversized</h4>
+      <p class="text-blue-500 font-bold">₹1299</p>
+      <button data-name="Hoodie Oversized" data-price="1299" class="addToCart mt-3 bg-blue-500 text-white w-full py-2 rounded-lg hover:bg-blue-600">Add to Cart</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- Offers -->
+<section id="offers" class="bg-blue-50 px-6 py-16 text-center">
+  <h3 class="text-3xl font-semibold mb-3">Special Offers</h3>
+  <p class="text-gray-600">🔥 Flat 20% OFF on Orders Above ₹1999</p>
+  <p class="text-gray-600">🚚 Free Delivery Above ₹999</p>
+
+  <button id="offerBtn" class="mt-6 bg-blue-500 text-white px-6 py-3 rounded-full hover:bg-blue-600">
+    Claim on WhatsApp
+  </button>
+</section>
+
+<!-- About -->
+<section id="about" class="px-6 py-16 max-w-6xl mx-auto">
+  <h3 class="text-3xl font-semibold mb-4">About Us</h3>
+  <p class="text-gray-700 leading-relaxed">
+    TrendWear is a modern clothing brand offering stylish products at affordable prices.
+    We ensure premium quality, trendy styles, and fast delivery.
+  </p>
+</section>
+
+<!-- Contact + Map -->
+<!-- Contact + Map -->
+<section id="contact" class="px-6 py-16 bg-white">
+  <h3 class="text-3xl font-semibold mb-4">Contact Us</h3>
+
+  <p>📞 <a href="tel:+919999999999" class="text-blue-500">+91 99999 99999</a></p>
+  <p>📲 WhatsApp Orders: <a href="https://wa.me/919999999999" target="_blank" class="text-blue-500">Click Here</a></p>
+
+  <!-- Working Google Map -->
+  <iframe 
+    width="100%" 
+    height="350" 
+    style="border:0; border-radius:10px;" 
+    loading="lazy" 
+    allowfullscreen 
+    referrerpolicy="no-referrer-when-downgrade"
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31520.32475767747!2d77.59456279999999!3d12.9715987!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1670f739b50d%3A0x28f0ca775cdbc6!2sBangalore%2C%20India!5e0!3m2!1sen!2sin!4v1709999999999">
+  </iframe>
+</section>
+
+
+<!-- Footer -->
+<footer class="text-center bg-black text-white py-4">
+  © <span id="year"></span> TrendWear — All Rights Reserved
+</footer>
+
+<!-- Floating WhatsApp -->
+<a id="whatsappFloat" href="https://wa.me/919999999999" target="_blank"
+   class="fixed bottom-5 right-5 bg-green-500 text-white px-5 py-3 rounded-full shadow-lg">
+  💬 Chat
+</a>
+
+<script>
+  let cart = [];
+  const number = "919999999999";
+
+  // Add to cart functionality
+  document.querySelectorAll(".addToCart").forEach(btn => {
+    btn.onclick = () => {
+      cart.push({ name: btn.dataset.name, price: btn.dataset.price });
+      document.getElementById("cartBtn").innerText = `Cart (${cart.length})`;
+    };
+  });
+
+  // Open cart WhatsApp message
+  document.getElementById("cartBtn").onclick = () => {
+    if(cart.length === 0) return alert("Your cart is empty!");
+
+    let message = "🛍 ORDER DETAILS:\n\n";
+    cart.forEach(item => message += `• ${item.name} — ₹${item.price}\n`);
+    message += `\nTotal Items: ${cart.length}`;
+
+    window.open(`https://wa.me/${number}?text=${encodeURIComponent(message)}`, "_blank");
+  };
+
+  document.getElementById("offerBtn").onclick = () => {
+    window.open(`https://wa.me/${number}?text=Hi, I want to claim the offer.`, "_blank");
+  };
+
+  document.getElementById("year").innerText = new Date().getFullYear();
+</script>
+
+</body>
+</html>
